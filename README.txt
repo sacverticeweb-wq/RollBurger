@@ -1,16 +1,23 @@
-ROLLBURGER — CONCEITO DIGITAL NÃO OFICIAL
+ROLLBURGER — CONCEITO V2
 
 Arquivos:
 - index.html
 - styles.css
 - script.js
 
-Deploy:
-1. Envie os 3 arquivos para a raiz de um repositório GitHub.
-2. Ative Settings > Pages > Deploy from branch.
-3. Escolha main / root.
+Pronto para GitHub Pages / hospedagem estática.
+
+Melhorias V2:
+- Scroll motion no hero e na seção de burger em camadas
+- Barra de progresso de scroll
+- Hero mais visual e menos textual
+- Cards de produto maiores e com hover/tilt
+- Carrossel horizontal nativo no mobile
+- Posters visuais e mais imagens de burger
+- Builder de pedido mantido e simplificado
+- Melhor tratamento responsivo
+- Menos animações pesadas em telas móveis
+- Suporte a prefers-reduced-motion
 
 Observação:
-- As fotos são carregadas por URLs públicas do cardápio da RollBurger e não estão empacotadas no ZIP.
-- O conceito não se apresenta como site oficial.
-- Valores e horários são informações públicas e podem mudar; revise antes de uma apresentação definitiva.
+Conceito não oficial. Fotos são carregadas de URLs públicas e podem depender da disponibilidade do servidor de origem.

@@ -1,268 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#090909" />
-  <meta name="description" content="Conceito visual não oficial para RollBurger Alphaville — burgers artesanais e experiência rock'n'roll." />
-  <title>RollBurger — Rock'n'Roll em forma de Burger</title>
-
-  <meta property="og:title" content="RollBurger — experiência digital concept" />
-  <meta property="og:description" content="Conceito não oficial inspirado na identidade rock'n'roll da RollBurger Alphaville." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" />
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070707">
+  <meta name="description" content="Conceito visual não oficial para RollBurger Alphaville — burger artesanal e experiência rock'n'roll.">
+  <title>RollBurger — Turn the volume up</title>
+  <meta property="og:title" content="RollBurger — digital concept">
+  <meta property="og:description" content="Uma experiência digital rock'n'roll para a RollBurger Alphaville.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="noise"></div>
-  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
 
   <header class="nav" id="nav">
-    <a class="brand" href="#top" aria-label="RollBurger início">
-      <span class="brand-bolt">R</span>
-      <span class="brand-text"><b>ROLL</b><strong>BURGER</strong></span>
-    </a>
-
-    <nav class="nav-links" aria-label="Navegação principal">
-      <a href="#burgers">BURGERS</a>
-      <a href="#experience">EXPERIÊNCIA</a>
-      <a href="#reviews">AVALIAÇÕES</a>
-      <a href="#visit">ALPHAVILLE</a>
-    </nav>
-
-    <a class="nav-order magnetic" target="_blank" rel="noopener" href="https://cardapio.rollburger.com.br/">
-      PEDIR AGORA <span>↗</span>
-    </a>
-
-    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu"><span></span><span></span></button>
+    <a class="brand" href="#top" aria-label="RollBurger início"><i>R</i><span><b>ROLL</b><strong>BURGER</strong></span></a>
+    <nav class="navlinks" aria-label="Navegação"><a href="#burgers">BURGERS</a><a href="#show">O SHOW</a><a href="#order">PEDIDO</a><a href="#visit">ALPHAVILLE</a></nav>
+    <a class="order magnetic" href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">PEDIR <b>↗</b></a>
+    <button class="menubtn" id="menubtn" aria-label="Abrir menu"><span></span><span></span></button>
   </header>
-
-  <aside class="mobile-menu" id="mobileMenu">
-    <a href="#burgers">BURGERS</a>
-    <a href="#experience">EXPERIÊNCIA</a>
-    <a href="#reviews">AVALIAÇÕES</a>
-    <a href="#visit">ALPHAVILLE</a>
-    <a href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">PEDIR AGORA ↗</a>
-  </aside>
+  <aside class="mobilemenu" id="mobilemenu"><a href="#burgers">BURGERS</a><a href="#show">O SHOW</a><a href="#order">PEDIDO</a><a href="#visit">ALPHAVILLE</a><a href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">PEDIR AGORA ↗</a></aside>
 
   <main id="top">
-    <section class="hero section-dark">
-      <div class="hero-stage">
-        <div class="hero-copy reveal">
-          <p class="eyebrow"><span></span> ALPHAVILLE • BURGER ARTESANAL • ROCK'N'ROLL</p>
-          <h1>
-            <span>BURGER</span>
-            <span class="outline">NO PONTO.</span>
-            <span class="acid">VOLUME</span>
-            <span>NO MÁXIMO.</span>
-          </h1>
-          <p class="hero-sub">Uma experiência de burger artesanal com atitude, música e sabor — agora traduzida para uma experiência digital que começa antes da primeira mordida.</p>
-          <div class="hero-actions">
-            <a class="btn btn-fill magnetic" href="#burgers">VER OS BURGERS <b>↓</b></a>
-            <a class="btn btn-ghost magnetic" href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">ABRIR CARDÁPIO <b>↗</b></a>
-          </div>
-        </div>
-
-        <div class="hero-media reveal delay-1">
-          <div class="hero-ring ring-one"></div>
-          <div class="hero-ring ring-two"></div>
-          <div class="hero-image-wrap">
-            <img src="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" alt="Burger artesanal RollBurger" />
-          </div>
-          <div class="sticker sticker-one">100%<br><b>ARTESANAL</b></div>
-          <div class="sticker sticker-two"><b>4,9 ★</b><small>GOOGLE</small></div>
-        </div>
+    <section class="hero dark" data-scroll-zone>
+      <div class="hero-bg-word" aria-hidden="true">ROLL</div>
+      <div class="hero-copy">
+        <p class="kicker reveal"><span></span> ALPHAVILLE • 180G • ROCK'N'ROLL</p>
+        <h1 class="hero-title">
+          <span class="line reveal">TURN THE</span>
+          <span class="line acid reveal d1">VOLUME</span>
+          <span class="line outline reveal d2">UP.</span>
+        </h1>
+        <p class="hero-small reveal d2">Burger artesanal. Visual alto. Texto baixo.</p>
+        <div class="hero-actions reveal d2"><a class="btn fill magnetic" href="#burgers">VER BURGERS ↓</a><a class="btn ghost magnetic" href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">CARDÁPIO ↗</a></div>
       </div>
 
-      <div class="hero-bottom">
-        <div class="hero-stat"><b>180G</b><span>blend nos burgers<br>clássicos</span></div>
-        <div class="hero-stat"><b>4,9★</b><span>reputação forte<br>em Alphaville</span></div>
-        <div class="hero-stat"><b>ROCK</b><span>playlist, ambiente<br>e identidade</span></div>
+      <div class="hero-burger-wrap" id="heroBurger">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="burger-halo"></div>
+        <img class="hero-burger" src="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" alt="Burger RollBurger">
+        <div class="stamp stamp-a"><b>4,9★</b><span>GOOGLE</span></div>
+        <div class="stamp stamp-b"><b>180G</b><span>NO PALCO</span></div>
       </div>
+
+      <div class="hero-rail"><span>BURGER</span><i>✦</i><span>BACON</span><i>✦</i><span>CHEDDAR</span><i>✦</i><span>ROCK</span><i>✦</i><span>ALPHAVILLE</span></div>
     </section>
 
-    <section class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>BURGERS ARTESANAIS INSANOS</span><i>✦</i><span>EXPERIÊNCIA ROCK'N'ROLL</span><i>✦</i><span>ALPHAVILLE</span><i>✦</i><span>CHEDDAR</span><i>✦</i><span>BACON</span><i>✦</i>
-        <span>BURGERS ARTESANAIS INSANOS</span><i>✦</i><span>EXPERIÊNCIA ROCK'N'ROLL</span><i>✦</i><span>ALPHAVILLE</span><i>✦</i><span>CHEDDAR</span><i>✦</i><span>BACON</span><i>✦</i>
-      </div>
-    </section>
+    <section class="marquee" aria-hidden="true"><div><span>BURGERS ARTESANAIS INSANOS</span><i>✦</i><span>EXPERIÊNCIA ROCK'N'ROLL</span><i>✦</i><span>180G</span><i>✦</i><span>ALPHAVILLE</span><i>✦</i><span>BURGERS ARTESANAIS INSANOS</span><i>✦</i><span>EXPERIÊNCIA ROCK'N'ROLL</span><i>✦</i><span>180G</span><i>✦</i><span>ALPHAVILLE</span><i>✦</i></div></section>
 
-    <section class="manifesto" id="experience">
-      <div class="manifesto-grid">
-        <div class="manifesto-kicker reveal">
-          <p class="eyebrow"><span></span> 01 / O CONCEITO</p>
-          <div class="vertical-word">LOUD</div>
-        </div>
-        <div class="manifesto-copy reveal delay-1">
-          <h2>AQUI O SHOW<br>COMEÇA <em>ANTES</em><br>DO PRIMEIRO BITE.</h2>
-          <p>A RollBurger já se posiciona como uma experiência rock'n'roll. A proposta desta página é levar essa personalidade para cada scroll: produto em primeiro plano, movimento, textura e caminho direto para o pedido.</p>
-        </div>
-      </div>
+    <section class="burger-showcase dark" id="burgers">
+      <div class="showcase-head reveal"><p class="kicker light"><span></span> SETLIST DA CASA</p><h2>NO TEXTÃO.<br><em>JUST BURGER.</em></h2></div>
 
-      <div class="feature-strip">
-        <article class="feature-card reveal"><small>01</small><b>CARNE</b><span>Blend alto, suculência e presença de palco.</span></article>
-        <article class="feature-card reveal delay-1"><small>02</small><b>IDENTIDADE</b><span>Rock'n'roll sem cair em clichê visual genérico.</span></article>
-        <article class="feature-card reveal delay-2"><small>03</small><b>CONVERSÃO</b><span>O site aquece a fome e leva direto ao cardápio próprio.</span></article>
-      </div>
-    </section>
-
-    <section class="burgers section-dark" id="burgers">
-      <div class="section-head reveal">
-        <div>
-          <p class="eyebrow light"><span></span> 02 / SETLIST DA CASA</p>
-          <h2>ESCOLHA<br>SUA <em>FAIXA.</em></h2>
-        </div>
-        <p>Produtos e preços públicos consultados no cardápio online da RollBurger. Valores podem mudar.</p>
-      </div>
-
-      <div class="burger-grid">
-        <article class="burger-card hero-card reveal">
-          <div class="burger-image">
-            <img src="https://fibo.promokit.com.br/images/empresa/52d7fba0-1746-11ee-82c0-3f55db91e0b6.jpeg" alt="Burger RollBurger com cheddar e cebola caramelizada" />
-            <span class="tag">FAIXA 01</span>
-          </div>
-          <div class="burger-info">
-            <div><small>180G • CLÁSSICO</small><h3>BURGER CLÁSSICO</h3></div>
-            <b class="price">R$ 33,90</b>
-          </div>
-          <p>Blend bovino, cheddar, maionese verde e pão brioche.</p>
-          <a target="_blank" rel="noopener" href="https://cardapio.rollburger.com.br/">PEDIR NO CARDÁPIO <span>↗</span></a>
+      <div class="burger-track">
+        <article class="big-card reveal tilt">
+          <div class="photo"><img src="https://fibo.promokit.com.br/images/empresa/52d7fba0-1746-11ee-82c0-3f55db91e0b6.jpeg" alt="Burger Clássico RollBurger"><span>01</span></div>
+          <div class="info"><div><small>180G • CHEDDAR • BRIOCHE</small><h3>BURGER<br>CLÁSSICO</h3></div><strong>R$ 33,90</strong></div>
+          <a href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">PEDIR ESSA FAIXA ↗</a>
         </article>
-
-        <article class="burger-card reveal delay-1">
-          <div class="burger-image">
-            <img src="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" alt="Burger RollBurger" />
-            <span class="tag">FAIXA 02</span>
-          </div>
-          <div class="burger-info">
-            <div><small>180G • BACON</small><h3>BURGER BACON</h3></div>
-            <b class="price">R$ 44,90</b>
-          </div>
-          <p>Blend bovino, cheddar, molho especial, bacon e cebola caramelizada.</p>
-          <a target="_blank" rel="noopener" href="https://cardapio.rollburger.com.br/">PEDIR NO CARDÁPIO <span>↗</span></a>
+        <article class="big-card reveal d1 tilt">
+          <div class="photo crop-bacon"><img src="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" alt="Burger Bacon RollBurger"><span>02</span></div>
+          <div class="info"><div><small>180G • BACON • CEBOLA</small><h3>BURGER<br>BACON</h3></div><strong>R$ 44,90</strong></div>
+          <a href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">PEDIR ESSA FAIXA ↗</a>
         </article>
-
-        <article class="burger-card reveal delay-2">
-          <div class="burger-image visual-special">
-            <img src="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" alt="Burger RollBurger especial" />
-            <span class="tag">FAIXA 03</span>
-          </div>
-          <div class="burger-info">
-            <div><small>180G • COMPLETO</small><h3>ESPECIAL</h3></div>
-            <b class="price">R$ 49,90</b>
-          </div>
-          <p>Blend 180g, cheddar, cebola roxa, picles, alface, tomate, bacon e molho especial.</p>
-          <a target="_blank" rel="noopener" href="https://cardapio.rollburger.com.br/">PEDIR NO CARDÁPIO <span>↗</span></a>
+        <article class="big-card reveal d2 tilt">
+          <div class="photo crop-special"><img src="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" alt="Burger Especial RollBurger"><span>03</span></div>
+          <div class="info"><div><small>180G • COMPLETO • MOLHO</small><h3>ESPECIAL</h3></div><strong>R$ 49,90</strong></div>
+          <a href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">PEDIR ESSA FAIXA ↗</a>
         </article>
       </div>
     </section>
 
-    <section class="spotlight">
-      <div class="spotlight-image reveal">
-        <img src="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" alt="Burger artesanal RollBurger em destaque" />
-        <div class="vinyl" aria-hidden="true"><span>ROLL<br>BURGER</span></div>
-      </div>
-      <div class="spotlight-copy reveal delay-1">
-        <p class="eyebrow"><span></span> 03 / SEM PLAYBACK</p>
-        <h2>180G.<br>BRIOCHE.<br><em>ATITUDE.</em></h2>
-        <p>Sem esconder o produto atrás de texto demais. A proposta coloca o burger no palco principal e transforma ingredientes em desejo visual.</p>
-        <div class="ingredient-lines">
-          <div><span>01</span><b>BLEND</b><small>180g</small></div>
-          <div><span>02</span><b>CHEDDAR</b><small>cremosidade</small></div>
-          <div><span>03</span><b>BRIOCHE</b><small>maciez</small></div>
-          <div><span>04</span><b>ROCK'N'ROLL</b><small>identidade</small></div>
-        </div>
+    <section class="wow" id="show" data-scroll-zone>
+      <div class="wow-copy reveal"><p class="kicker"><span></span> O SHOW</p><h2>180G<br>EM <em>QUEDA.</em></h2><p>Role a página. O burger desmonta. A fome monta.</p></div>
+      <div class="burger-explode" id="explode">
+        <div class="layer l1"><span>PÃO</span></div>
+        <div class="layer l2"><span>MOLHO</span></div>
+        <div class="layer l3"><span>CHEDDAR</span></div>
+        <div class="layer l4"><span>180G</span></div>
+        <div class="layer l5"><span>BACON</span></div>
+        <div class="layer l6"><span>BRIOCHE</span></div>
+        <img src="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" alt="Burger RollBurger em efeito de camadas">
       </div>
     </section>
 
-    <section class="build section-dark" id="build">
-      <div class="section-head reveal">
-        <div>
-          <p class="eyebrow light"><span></span> 04 / MONTE O SETLIST</p>
-          <h2>VOCÊ ESCOLHE.<br><em>A COZINHA TOCA.</em></h2>
-        </div>
-        <p>Uma interação demonstrativa para mostrar como o site pode envolver o cliente antes de levá-lo ao pedido oficial.</p>
-      </div>
+    <section class="poster-strip dark">
+      <div class="poster acidposter reveal"><small>FAIXA 01</small><b>180G</b><span>BLEND</span></div>
+      <div class="poster photo-poster reveal d1"><img src="https://fibo.promokit.com.br/images/empresa/52d7fba0-1746-11ee-82c0-3f55db91e0b6.jpeg" alt="Burger artesanal"><b>HOT<br>TRACK</b></div>
+      <div class="poster blackposter reveal d2"><small>FAIXA 03</small><b>4,9★</b><span>ALPHAVILLE</span></div>
+    </section>
 
+    <section class="order-section dark" id="order">
+      <div class="order-head reveal"><p class="kicker light"><span></span> MONTE O SETLIST</p><h2>ESCOLHE.<br><em>DÁ PLAY.</em></h2></div>
       <div class="builder">
-        <div class="builder-options reveal">
-          <div class="step">
-            <div class="step-title"><span>1</span><div><small>ESCOLHA O</small><b>BURGER</b></div></div>
-            <button class="choice active" data-group="base" data-name="Burger Clássico" data-price="33.90"><strong>Burger Clássico</strong><span>R$ 33,90</span></button>
-            <button class="choice" data-group="base" data-name="Classic Salada" data-price="42.90"><strong>Classic Salada</strong><span>R$ 42,90</span></button>
-            <button class="choice" data-group="base" data-name="Burger Bacon" data-price="44.90"><strong>Burger Bacon</strong><span>R$ 44,90</span></button>
-            <button class="choice" data-group="base" data-name="Especial" data-price="49.90"><strong>Especial</strong><span>R$ 49,90</span></button>
-          </div>
-
-          <div class="step">
-            <div class="step-title"><span>2</span><div><small>ACRESCENTE</small><b>EXTRA</b></div></div>
-            <button class="choice active" data-group="extra" data-name="Sem extra" data-price="0"><strong>Sem extra</strong><span>+ R$ 0</span></button>
-            <button class="choice" data-group="extra" data-name="Extra demonstrativo" data-price="8"><strong>Extra demonstrativo</strong><span>+ R$ 8</span></button>
-          </div>
+        <div class="choices reveal">
+          <div class="choice-head"><span>01</span><b>BURGER</b></div>
+          <button class="choice active" data-group="base" data-name="Burger Clássico" data-price="33.90"><strong>BURGER CLÁSSICO</strong><span>R$ 33,90</span></button>
+          <button class="choice" data-group="base" data-name="Burger Bacon" data-price="44.90"><strong>BURGER BACON</strong><span>R$ 44,90</span></button>
+          <button class="choice" data-group="base" data-name="Especial" data-price="49.90"><strong>ESPECIAL</strong><span>R$ 49,90</span></button>
+          <div class="choice-head second"><span>02</span><b>EXTRA</b></div>
+          <button class="choice active" data-group="extra" data-name="Sem extra" data-price="0"><strong>SEM EXTRA</strong><span>+ R$ 0</span></button>
+          <button class="choice" data-group="extra" data-name="Bacon extra" data-price="8"><strong>BACON EXTRA</strong><span>+ R$ 8</span></button>
+          <button class="choice" data-group="extra" data-name="Cheddar extra" data-price="6"><strong>CHEDDAR EXTRA</strong><span>+ R$ 6</span></button>
         </div>
-
-        <div class="ticket reveal delay-1">
-          <div class="ticket-top"><span>ROLLBURGER / SETLIST</span><b>#044</b></div>
-          <div class="ticket-title"><small>SEU PEDIDO</small><h3 id="orderName">Burger Clássico</h3></div>
-          <ul>
-            <li><span id="baseLine">Burger Clássico</span><b>1x</b></li>
-            <li><span id="extraLine">Sem extra</span><b>+</b></li>
-          </ul>
-          <div class="ticket-total"><small>TOTAL ESTIMADO</small><b id="orderTotal">R$ 33,90</b></div>
-          <a class="ticket-cta" target="_blank" rel="noopener" href="https://cardapio.rollburger.com.br/">ABRIR CARDÁPIO OFICIAL ↗</a>
-          <p>Interação conceitual. O pedido real continua no canal oficial da RollBurger.</p>
-        </div>
+        <aside class="ticket reveal d1">
+          <div class="ticket-top"><span>ROLLBURGER / SETLIST</span><b>#180</b></div>
+          <small>AGORA TOCANDO</small><h3 id="orderName">Burger Clássico</h3>
+          <ul><li><span id="baseLine">Burger Clássico</span><b>1x</b></li><li><span id="extraLine">Sem extra</span><b>+</b></li></ul>
+          <div class="total"><span>TOTAL</span><b id="orderTotal">R$ 33,90</b></div>
+          <a href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">ABRIR CARDÁPIO OFICIAL ↗</a>
+          <p>Interação demonstrativa. Valores podem mudar.</p>
+        </aside>
       </div>
     </section>
 
-    <section class="reviews" id="reviews">
-      <div class="reviews-title reveal">
-        <p class="eyebrow"><span></span> 05 / QUEM FALA É A GALERA</p>
-        <h2>4,9★<br><em>ALPHAVILLE</em><br>APROVA.</h2>
-      </div>
-      <div class="reviews-grid">
-        <article class="review-card reveal"><div class="stars">★★★★★</div><p>“Burger muito saboroso, ambiente agradável e atendimento elogiado.”</p><footer><b>GOOGLE</b><span>tema recorrente em avaliações públicas</span></footer></article>
-        <article class="review-card loud reveal delay-1"><div class="stars">★★★★★</div><p>“O rock ambiente aparece junto da comida e do atendimento como parte da experiência.”</p><footer><b>ROLLBURGER</b><span>experiência rock'n'roll</span></footer></article>
-        <article class="review-card reveal delay-2"><div class="stars">★★★★★</div><p>“Uma das hamburguerias favoritas da região para quem procura burger artesanal em Alphaville.”</p><footer><b>ALPHAVILLE</b><span>reputação local</span></footer></article>
+    <section class="social-proof">
+      <div class="score reveal"><span>4,9</span><b>★</b><small>GOOGLE • ALPHAVILLE</small></div>
+      <div class="quotes">
+        <article class="reveal"><b>“BURGER MUITO BOM.”</b><span>produto</span></article>
+        <article class="reveal d1"><b>“AMBIENTE INCRÍVEL.”</b><span>experiência</span></article>
+        <article class="reveal d2"><b>“PLAYLIST PERFEITA.”</b><span>rock'n'roll</span></article>
       </div>
     </section>
 
-    <section class="visit section-dark" id="visit">
-      <div class="visit-copy reveal">
-        <p class="eyebrow light"><span></span> 06 / AO VIVO</p>
-        <h2>SAI DA TELA.<br>VEM PRO<br><em>SHOW.</em></h2>
-        <p>Praça das Paineiras, 44 — Centro Comercial Alphaville, Barueri/SP.</p>
-        <div class="visit-info">
-          <div><small>ALMOÇO</small><b>TER–SEX • 12H–14H30</b></div>
-          <div><small>NOITE</small><b>TER–DOM • 17H–22H30</b></div>
-          <div><small>CONTATO</small><b>(11) 94858-9908</b></div>
-        </div>
-        <div class="visit-actions">
-          <a class="btn btn-fill magnetic" href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">PEDIR AGORA <b>↗</b></a>
-          <a class="btn btn-ghost magnetic" href="https://www.instagram.com/roll.burger/" target="_blank" rel="noopener">INSTAGRAM <b>↗</b></a>
-        </div>
-      </div>
-
-      <div class="visit-poster reveal delay-1">
-        <div class="poster-line">ROLL</div>
-        <div class="poster-line outline">BURGER</div>
-        <div class="poster-badge">ALPHAVILLE<br>SP</div>
-        <p>BURGERS ARTESANAIS INSANOS<br>EXPERIÊNCIA ROCK'N'ROLL</p>
-      </div>
+    <section class="visit dark" id="visit">
+      <div class="visit-photo reveal"><img src="https://fibo.promokit.com.br/images/empresa/65dc23a0-e8f9-11ed-9868-93bacaa46817.jpeg" alt="RollBurger Alphaville"><div class="bigtype">ROLL<br>WITH<br>IT.</div></div>
+      <div class="visit-copy reveal d1"><p class="kicker light"><span></span> ALPHAVILLE</p><h2>O SHOW<br><em>É AQUI.</em></h2><div class="meta"><div><small>ENDEREÇO</small><b>Praça das Paineiras, 44<br>Alphaville • Barueri/SP</b></div><div><small>CONTATO</small><b>(11) 94858-9908</b></div></div><a class="btn fill magnetic" href="https://cardapio.rollburger.com.br/" target="_blank" rel="noopener">PEDIR AGORA ↗</a></div>
     </section>
   </main>
 
-  <footer>
-    <div class="footer-brand"><span class="brand-bolt small">R</span><div><b>ROLLBURGER</b><small>CONCEITO DIGITAL NÃO OFICIAL</small></div></div>
-    <p>Conceito visual criado apenas para apresentação comercial. Fotografias carregadas de canais públicos da marca; produtos e valores sujeitos a alteração.</p>
-    <a href="#top">VOLTAR AO TOPO ↑</a>
-  </footer>
-
+  <footer><div class="footbrand"><i>R</i><span><b>ROLLBURGER</b><small>CONCEITO DIGITAL NÃO OFICIAL</small></span></div><p>Conceito visual criado para apresentação. Informações e preços públicos podem sofrer alterações.</p><a href="#top">VOLTAR AO TOPO ↑</a></footer>
   <script src="script.js"></script>
 </body>
 </html>
